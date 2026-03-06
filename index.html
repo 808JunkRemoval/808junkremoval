@@ -1,0 +1,155 @@
+export default function KapoleiJunkRemovalWebsite() {
+  const services = [
+    'Furniture Removal',
+    'Appliance Hauling',
+    'Yard Waste Pickup',
+    'Garage Cleanouts',
+    'Moving Junk Removal',
+    'Light Debris Hauling',
+  ];
+
+  const pricing = [
+    { size: 'Small Load', details: 'A few items or a single bulky piece', price: 'Starting at $80' },
+    { size: 'Half Truck', details: 'Great for room cleanouts or medium pickups', price: 'Starting at $150' },
+    { size: 'Full Truck', details: 'Best for larger cleanouts and multiple items', price: 'Starting at $250' },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-white">
+      <section className="relative overflow-hidden border-b border-white/10">
+        <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/20 via-cyan-500/10 to-slate-950" />
+        <div className="relative mx-auto max-w-6xl px-6 py-20 md:py-28">
+          <div className="grid items-center gap-10 md:grid-cols-2">
+            <div>
+              <div className="mb-4 inline-flex rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-sm text-emerald-200">
+                Kapolei • West Oʻahu • Fast Pickup
+              </div>
+              <h1 className="text-4xl font-bold tracking-tight md:text-6xl">
+                Fast, Affordable Junk Removal in Kapolei
+              </h1>
+              <p className="mt-5 max-w-xl text-lg text-slate-300 md:text-xl">
+                Need old furniture, trash, or unwanted items gone? We haul it away quickly and professionally using our pickup truck service across Kapolei and West Oʻahu.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <a
+                  href="tel:808-210-9913"
+                  className="rounded-2xl bg-emerald-400 px-6 py-3 text-base font-semibold text-slate-950 shadow-lg transition hover:scale-[1.02]"
+                >
+                  Call for a Quote
+                </a>
+                <a
+                  href="sms:808-210-9913"
+                  className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 text-base font-semibold text-white transition hover:bg-white/10"
+                >
+                  Text Us
+                </a>
+              </div>
+              <p className="mt-4 text-sm text-slate-400">
+                Same-day and next-day availability based on schedule.
+              </p>
+            </div>
+
+            <div>
+              <div className="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-2xl backdrop-blur">
+                <div className="rounded-2xl bg-slate-900 p-6">
+                  <h2 className="text-2xl font-semibold">Why Choose Us?</h2>
+                  <div className="mt-5 grid gap-4 sm:grid-cols-2">
+                    {[
+                      'Locally based in Kapolei',
+                      'Affordable pickup-truck pricing',
+                      'Fast response times',
+                      'Friendly, reliable service',
+                    ].map((item) => (
+                      <div key={item} className="rounded-2xl border border-white/10 bg-slate-800/70 p-4 text-slate-200">
+                        {item}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-16">
+        <div className="mb-8 flex items-end justify-between gap-4">
+          <div>
+            <p className="text-sm uppercase tracking-[0.2em] text-emerald-300">Services</p>
+            <h2 className="mt-2 text-3xl font-bold md:text-4xl">What We Remove</h2>
+          </div>
+          <p className="max-w-md text-right text-slate-400">
+            We help homeowners, renters, and local families clear out unwanted items without the stress.
+          </p>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {services.map((service) => (
+            <div key={service} className="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-lg">
+              <div className="text-lg font-semibold">{service}</div>
+              <p className="mt-2 text-sm text-slate-400">
+                Quick pickup and haul-away service for {service.toLowerCase()} across West Oʻahu.
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="border-y border-white/10 bg-white/5">
+        <div className="mx-auto max-w-6xl px-6 py-16">
+          <p className="text-sm uppercase tracking-[0.2em] text-cyan-300">Pricing</p>
+          <h2 className="mt-2 text-3xl font-bold md:text-4xl">Simple Starting Rates</h2>
+          <div className="mt-8 grid gap-5 md:grid-cols-3">
+            {pricing.map((tier) => (
+              <div key={tier.size} className="rounded-3xl border border-white/10 bg-slate-900/80 p-6 shadow-xl">
+                <div className="text-xl font-semibold">{tier.size}</div>
+                <div className="mt-3 text-3xl font-bold text-emerald-300">{tier.price}</div>
+                <p className="mt-3 text-slate-400">{tier.details}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-slate-400">
+            Final price depends on item type, weight, location, and disposal needs.
+          </p>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-16">
+        <div className="grid gap-8 md:grid-cols-2">
+          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <p className="text-sm uppercase tracking-[0.2em] text-emerald-300">Service Area</p>
+            <h2 className="mt-2 text-3xl font-bold">Proudly Serving West Oʻahu</h2>
+            <p className="mt-4 text-slate-300">
+              Based in Kapolei and serving nearby communities including Ewa Beach, Makakilo, Waipahu, Ko Olina, and more.
+            </p>
+          </div>
+
+          <div className="rounded-3xl border border-white/10 bg-slate-900 p-8">
+            <p className="text-sm uppercase tracking-[0.2em] text-cyan-300">Contact</p>
+            <h2 className="mt-2 text-3xl font-bold">Get a Free Quote</h2>
+            <p className="mt-4 text-slate-300">
+              Send us a photo of your items and we’ll give you a fast estimate.
+            </p>
+            <div className="mt-6 space-y-3 text-slate-200">
+              <div><span className="font-semibold">Phone:</span> (808) 555-0100</div>
+              <div><span className="font-semibold">Email:</span> 808junkremovalservices@gmail.com</div>
+              <div><span className="font-semibold">Hours:</span> Mon–Sat, 8:00 AM – 6:00 PM</div>
+            </div>
+            <div className="mt-6 flex flex-wrap gap-4">
+              <a href="tel:808-210-9913" className="rounded-2xl bg-white px-5 py-3 font-semibold text-slate-950 transition hover:scale-[1.02]">
+                Call Now
+              </a>
+              <a href="mailto:808junkremovalservices@gmail.com" className="rounded-2xl border border-white/15 px-5 py-3 font-semibold text-white transition hover:bg-white/10">
+                Email Us
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer className="border-t border-white/10 px-6 py-8 text-center text-sm text-slate-400">
+        © 2026 808 Junk Removal. Fast pickup. Fair prices. Local service.
+      </footer>
+    </div>
+  );
+}
